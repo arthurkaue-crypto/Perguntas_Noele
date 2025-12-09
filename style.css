@@ -1,0 +1,99 @@
+
+
+html, body { display: grid }
+html { height: 100% }
+body { background: #222 }
+
+.loading-text {
+	place-self: center;
+	background-color: #ffffff;
+	/* being excessively careful with compat, 
+	 * though this has been supported unprefixed and 
+	 * in the shorthand across major browsers for a while;
+	 * but it catches the latest browser versions supported 
+	 * on Wndows XP, 7 and 8; yeah, they exist in 2025 */
+	-webkit-background-clip: text;
+	        background-clip: text;
+	/* use color, don't use -webkit-text-fill-color anymore, 
+	 * was meant to solve a problem we haven't had in years */
+	color: transparent;
+	font: 900 clamp(2em, 10vw, 10em) exo, sans-serif;
+	animation: shimmer 2s linear infinite
+}
+
+@keyframes shimmer { to { background-position: 100% } }
+
+/* avoid problems in high contrast mode */
+@media (forced-colors: active) {
+  p {
+    background: #212121;
+    color: aquamarine
+  }
+}
+
+body {
+	background: linear-gradient(-45deg, #000000, #e73c7e, #23a6d5, #23d5ab);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+	height: 100vh;
+}
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
+
+.fundodofundo{justify-content: center; align-items: center;}
+.fundo-texto{
+    
+    
+  
+    height: 250px;  
+    
+    border-radius: 15px;
+    margin: 10px;
+}
+
+.loading-text{
+    place-self: center;
+   text-align: center;
+}
+.arquivo {
+    place-self: center;
+   text-align: center;
+}
+.buton {
+    place-self: center;
+   text-align: center;
+   font-family: "Lato", sans-serif;
+   font-weight: 400;
+   font-style: normal;
+   
+}
+.buton button {
+    background-color: #e73c7e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 36px;
+}
+.buton button:hover {
+    background-color: #ff4b8b;
+
+}
+.buton button:active {
+    background-color: #c3315c;
+}
+
+
+.costa{ display: flex; justify-content: center; align-items: center; height: 200px; margin: 50px;}
+.resultado{text-align: center; display: flex; font-family: Verdana, Geneva, Tahoma, sans-serif; color: white; font-size: 20px;}
